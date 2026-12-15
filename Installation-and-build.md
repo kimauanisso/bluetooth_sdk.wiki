@@ -60,9 +60,8 @@ cmake -S examples/uart -B build/uart -DPICO_SDK_PATH="$PICO_SDK_PATH"
 cmake --build build/uart
 ```
 
-**Current status:** `examples/uart/main.c` still uses the old
-`bluetooth_config_t` name; the current header declares `bt_kmn_uart_config_t`.
-The example needs to be updated to build against the current API.
+The UART example configures the transport with `bt_kmn_uart_config_t` and
+produces `build/uart/bt_kmn_example.uf2`.
 
 ## Flashing
 

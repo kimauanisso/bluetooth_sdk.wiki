@@ -46,5 +46,5 @@ mode depend on the module.
 Setup registers UART as the SDK log destination. UART transmission and handlers
 may block; avoid long-running handlers if other events need prompt attention.
 
-The example in `examples/uart/` registers LED commands. See the configuration
-type note in [[Installation and build|Installation-and-build]].
+The example in `examples/uart/` registers LED commands. See
+[[Installation and build|Installation-and-build]] for build instructions.
